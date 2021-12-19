@@ -7,4 +7,4 @@ A statically compiled and dependency-free Bencode editor in Go, useful for comma
 Documentation
 -------------
 
- * Commands: [docs/cli](rbedit.md)
+ * Commands: [[docs/cli|rbedit]]
