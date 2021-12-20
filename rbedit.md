@@ -19,10 +19,10 @@ rbedit [OPTIONS] COMMAND
 
 ### SEE ALSO
 
-* [[rbedit announce|rbedit_announce.md]]	 - BitTorrent announce related commands
-* [[rbedit announce-list|rbedit_announce-list.md]]	 - BitTorrent announce-list related commands
-* [[rbedit get|rbedit_get.md]]	 - Get object
-* [[rbedit hash|rbedit_hash.md]]	 - SHA256 hashing commands
-* [[rbedit put|rbedit_put.md]]	 - Put object
-* [[rbedit remove|rbedit_remove.md]]	 - Remove object
+* [[rbedit announce|rbedit_announce]]	 - BitTorrent announce related commands
+* [[rbedit announce-list|rbedit_announce-list]]	 - BitTorrent announce-list related commands
+* [[rbedit get|rbedit_get]]	 - Get object
+* [[rbedit hash|rbedit_hash]]	 - SHA256 hashing commands
+* [[rbedit put|rbedit_put]]	 - Put object
+* [[rbedit remove|rbedit_remove]]	 - Remove object
 

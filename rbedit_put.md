@@ -26,5 +26,5 @@ rbedit put [OPTIONS] KEY-PATH...
 
 ### SEE ALSO
 
-* [[rbedit|rbedit.md]]	 - A dependency-free bencode editor
+* [[rbedit|rbedit]]	 - A dependency-free bencode editor
 

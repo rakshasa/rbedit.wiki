@@ -19,7 +19,7 @@ rbedit announce [OPTIONS] COMMAND
 
 ### SEE ALSO
 
-* [[rbedit|rbedit.md]]	 - A dependency-free bencode editor
-* [[rbedit announce get|rbedit_announce_get.md]]	 - Get announce url
-* [[rbedit announce put|rbedit_announce_put.md]]	 - Set tracker announce URI
+* [[rbedit|rbedit]]	 - A dependency-free bencode editor
+* [[rbedit announce get|rbedit_announce_get]]	 - Get announce url
+* [[rbedit announce put|rbedit_announce_put]]	 - Set tracker announce URI
 

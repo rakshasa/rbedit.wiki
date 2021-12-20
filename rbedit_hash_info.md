@@ -20,5 +20,5 @@ rbedit hash info [OPTIONS]
 
 ### SEE ALSO
 
-* [[rbedit hash|rbedit_hash.md]]	 - SHA256 hashing commands
+* [[rbedit hash|rbedit_hash]]	 - SHA256 hashing commands
 

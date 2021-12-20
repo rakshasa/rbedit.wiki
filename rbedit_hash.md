@@ -19,6 +19,6 @@ rbedit hash COMMAND
 
 ### SEE ALSO
 
-* [[rbedit|rbedit.md]]	 - A dependency-free bencode editor
-* [[rbedit hash info|rbedit_hash_info.md]]	 - Get info hash
+* [[rbedit|rbedit]]	 - A dependency-free bencode editor
+* [[rbedit hash info|rbedit_hash_info]]	 - Get info hash
 

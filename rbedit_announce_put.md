@@ -22,5 +22,5 @@ rbedit announce put [OPTIONS] URI
 
 ### SEE ALSO
 
-* [[rbedit announce|rbedit_announce.md]]	 - BitTorrent announce related commands
+* [[rbedit announce|rbedit_announce]]	 - BitTorrent announce related commands
 

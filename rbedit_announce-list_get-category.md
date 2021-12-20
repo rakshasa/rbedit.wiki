@@ -20,5 +20,5 @@ rbedit announce-list get-category [OPTIONS] INDEX
 
 ### SEE ALSO
 
-* [[rbedit announce-list|rbedit_announce-list.md]]	 - BitTorrent announce-list related commands
+* [[rbedit announce-list|rbedit_announce-list]]	 - BitTorrent announce-list related commands
 
