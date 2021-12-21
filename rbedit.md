@@ -53,12 +53,12 @@ $ rbedit announce-list get --input ./test.torrent
 ### Available Commands
 
 ```
-  announce%!s(int=13) BitTorrent announce related commands
-  announce-list%!s(int=13) BitTorrent announce-list related commands
-  get%!s(int=13) Get object
-  hash%!s(int=13) SHA256 hashing commands
-  put%!s(int=13) Put object
-  remove%!s(int=13) Remove object
+       announce BitTorrent announce related commands
+  announce-list BitTorrent announce-list related commands
+            get Get object
+           hash SHA256 hashing commands
+            put Put object
+         remove Remove object
 ```
 
 
