@@ -50,15 +50,16 @@ $ rbedit announce-list get --input ./test.torrent
 ```
 
 
-## Available Commands
+### Available Commands
 
+```
  * announce
  * announce-list
  * get
  * hash
  * put
  * remove
-
+```
 
 
 ### Options
