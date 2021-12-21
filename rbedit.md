@@ -52,10 +52,6 @@ $ rbedit announce-list get --input ./test.torrent
 
 ### Command
 
-```
-rbedit [OPTIONS] COMMAND
-```
-
 ### Options
 
 ```
