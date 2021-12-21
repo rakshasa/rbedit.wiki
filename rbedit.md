@@ -47,10 +47,16 @@ $ rbedit announce-list get --input ./test.torrent
 0: http://tracker2.transamrit.net:8082/announce
 0: http://tracker3.transamrit.net:8082/announce
 0: http://0.example.com/announce
-```
+```## Available Commands
+
+ * announce
+ * announce-list
+ * get
+ * hash
+ * put
+ * remove
 
 
-### Command
 
 ### Options
 
