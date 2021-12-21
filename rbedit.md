@@ -4,6 +4,17 @@ A dependency-free bencode editor
 
 ### Synopsis
 
+Usage:  rbedit [OPTIONS] COMMAND
+
+Available Commands:
+  announce      BitTorrent announce related commands
+  announce-list BitTorrent announce-list related commands
+  get           Get object
+  hash          SHA256 hashing commands
+  put           Put object
+  remove        Remove object
+
+Use "rbedit [command] --help" for more information about a command.
 A statically compiled and dependency-free Bencode editor in Go, useful for command line use and scripts.
 
 To enable bash completions add the following to your ~/.bash_profile file:
