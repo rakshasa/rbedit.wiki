@@ -4,17 +4,6 @@ A dependency-free bencode editor
 
 ### Synopsis
 
-Usage:  rbedit [OPTIONS] COMMAND
-
-Available Commands:
-  announce      BitTorrent announce related commands
-  announce-list BitTorrent announce-list related commands
-  get           Get object
-  hash          SHA256 hashing commands
-  put           Put object
-  remove        Remove object
-
-Use "rbedit [command] --help" for more information about a command.
 A statically compiled and dependency-free Bencode editor in Go, useful for command line use and scripts.
 
 To enable bash completions add the following to your ~/.bash_profile file:
@@ -23,32 +12,48 @@ To enable bash completions add the following to your ~/.bash_profile file:
 . <(./build/rbedit-darwin-amd64 completion bash --no-descriptions)
 ```
 
-### Usage
 
-```
-rbedit [OPTIONS] COMMAND
-```
+## Usage
+
 
 ### Examples
 
-```
-```
-
-Print announce URL:
+Print tracker announce URL:
 
 ```bash
 $ rbedit announce get --input ./slackware-14.2-install-d1.torrent
 http://trackers.transamrit.net:8082/announce
 ```
 
-```bash
-# Print announce url
-$ rbedit announce get --input ./slackware-14.2-install-d1.torrent
-http://trackers.transamrit.net:8082/announce
+Change tracker announce URL:
 
-# Change announce url
+```bash
 $ rbedit announce put --input ./slackware-14.2-install-d1.torrent --inplace http://example.com/announce
 $ rbedit announce put --input ./slackware-14.2-install-d1.torrent --output ./new.torrent http://example.com/announce
+```
+
+Add tracker URL to announce list:
+
+```bash
+$ rbedit announce-list get --input ./slackware-14.2-install-d1.torrent
+0: http://tracker1.transamrit.net:8082/announce
+0: http://tracker2.transamrit.net:8082/announce
+0: http://tracker3.transamrit.net:8082/announce
+
+$ rbedit announce-list append-tracker --input ~/Downloads/slackware-14.2-install-d1.torrent --output ./test.torrent 0 http://0.example.com/announce
+
+$ rbedit announce-list get --input ./test.torrent
+0: http://tracker1.transamrit.net:8082/announce
+0: http://tracker2.transamrit.net:8082/announce
+0: http://tracker3.transamrit.net:8082/announce
+0: http://0.example.com/announce
+```
+
+
+### Command
+
+```
+rbedit [OPTIONS] COMMAND
 ```
 
 ### Options
