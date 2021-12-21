@@ -12,7 +12,7 @@ To enable bash completions add the following to your ~/.bash_profile file:
 . <(./build/rbedit-darwin-amd64 completion bash --no-descriptions)
 ```
 
-## Usage
+### Usage
 
 ```
 rbedit [OPTIONS] COMMAND
